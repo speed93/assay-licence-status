@@ -1,5 +1,5 @@
 {
   "k": 1,
-  "body": "{\"v\":1,\"issued\":\"2026-12-05T12:57:16.031Z\",\"revoked\":[\"b85dbf29c6240306d31fa10348916f00\",\"8f21912977a02baedf3b85661e6f81c3\",\"22f30c2e34e98835b565b576bdd23a9f\",\"d49eb5d58a235042215a5d60fd5c627b\",\"307be0967e2b05dfbbe3c89ee9771339\",\"f013e5d02672c7401c14eaa2677b88a1\"],\"contact\":{\"email\":\"ned.speed.ns@gmail.com\"}}",
-  "sig": "d_216FFmalLbgkKOdI-owv0RXJ1gGQX2NGCsyu52KouAHAPcoDj1hSeyG0dEPikXeHLILFfZ815uUb1VJk29oA"
+  "body": "{\"v\":1,\"issued\":\"2026-12-05T13:05:14.992Z\",\"revoked\":[\"8f21912977a02baedf3b85661e6f81c3\",\"22f30c2e34e98835b565b576bdd23a9f\",\"d49eb5d58a235042215a5d60fd5c627b\",\"307be0967e2b05dfbbe3c89ee9771339\",\"f013e5d02672c7401c14eaa2677b88a1\",\"b85dbf29c6240306d31fa10348916f00\",\"87556e941c9bfdc5679affc7b5193baf\"],\"contact\":{\"email\":\"ned.speed.ns@gmail.com\"}}",
+  "sig": "AjMQi_hL24EojCD5vhZ_3CAhaEJQFySrT2KNtlHKX0uTxxl9pp_6Nw7glM8qrl8GlLtI2LtQGH7dOVShlO84fA"
 }
