@@ -1,5 +1,5 @@
 {
   "k": 1,
-  "body": "{\"v\":1,\"issued\":\"2026-12-05T11:20:26.815Z\",\"revoked\":[\"f013e5d02672c7401c14eaa2677b88a1\",\"8f21912977a02baedf3b85661e6f81c3\",\"22f30c2e34e98835b565b576bdd23a9f\"],\"contact\":{\"email\":\"ned.speed.ns@gmail.com\"}}",
-  "sig": "pj0JmW0LBQfVSRrFjS4jQmLMFDcaWX-xze0ktdlikTCSuq93DzwbduLvhDhxn_oQhMpQ9Wx4r2FrcW2Xpx7WtA"
+  "body": "{\"v\":1,\"issued\":\"2026-12-05T11:41:14.376Z\",\"revoked\":[\"8f21912977a02baedf3b85661e6f81c3\",\"22f30c2e34e98835b565b576bdd23a9f\",\"d49eb5d58a235042215a5d60fd5c627b\",\"307be0967e2b05dfbbe3c89ee9771339\",\"f013e5d02672c7401c14eaa2677b88a1\"],\"contact\":{\"email\":\"ned.speed.ns@gmail.com\"}}",
+  "sig": "M04dB8B9UYf4_XMimGgiOFMRiGf5UCeFS-qiXcASOJ1TrFtKKY3ljkVsTbNqIT9SSukiA0bqxrWX1y0cEg6P_w"
 }
