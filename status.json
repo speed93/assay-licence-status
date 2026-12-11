@@ -1,5 +1,5 @@
 {
   "k": 1,
-  "body": "{\"v\":1,\"issued\":\"2026-12-09T00:52:11.982Z\",\"revoked\":[\"084e801b73486eb8634dd3c6666a6677\",\"eaf544a1965807bf004df59262a03f57\",\"8f21912977a02baedf3b85661e6f81c3\",\"22f30c2e34e98835b565b576bdd23a9f\",\"d49eb5d58a235042215a5d60fd5c627b\",\"307be0967e2b05dfbbe3c89ee9771339\",\"f013e5d02672c7401c14eaa2677b88a1\",\"b85dbf29c6240306d31fa10348916f00\",\"87556e941c9bfdc5679affc7b5193baf\"],\"contact\":{\"email\":\"ned.speed.ns@gmail.com\"}}",
-  "sig": "DKQ1iu3ZxQKjLjgcvZIfzeRKq2xoAXkJXjwrQYBQxAiWt6TnjiX_CvpA-_JQDvzsiOME1utkV7hrtqIhIdDIsg"
+  "body": "{\"v\":1,\"issued\":\"2026-12-11T03:10:49.129Z\",\"revoked\":[\"084e801b73486eb8634dd3c6666a6677\",\"eaf544a1965807bf004df59262a03f57\",\"8f21912977a02baedf3b85661e6f81c3\",\"22f30c2e34e98835b565b576bdd23a9f\",\"d49eb5d58a235042215a5d60fd5c627b\",\"307be0967e2b05dfbbe3c89ee9771339\",\"f013e5d02672c7401c14eaa2677b88a1\",\"b85dbf29c6240306d31fa10348916f00\",\"87556e941c9bfdc5679affc7b5193baf\",\"41887df4efb25b9a19553cfd9c1dd7cd\"],\"contact\":{\"email\":\"ned.speed.ns@gmail.com\"}}",
+  "sig": "20jK6Kr5INseYvCrzRGl1oIwf-wyXaqo3ATpKqM9t541Sq01cyEyITD2lWbU0fzM-UGxPMMCh0nM5EEpeWMOsw"
 }
